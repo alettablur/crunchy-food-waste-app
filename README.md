@@ -44,6 +44,24 @@ Wireframes and an interactive prototype in Figma, covering the core flow: home -
 
 🔗 [Figma - app wireframes](https://www.figma.com/design/PiCuL1c2PcsAm3WXfgL5aI/Mockup---Interface-Session---Design) · [Figma - personas board](https://www.figma.com/board/fqhnjfFVDhPeiC0HhAA64e/Persona)
 
+## Object-oriented analysis & design
+
+**Use cases.** The User adds food items (manual entry, barcode scan, or receipt import), manages the
+inventory, checks expiration dates, receives notifications, gets recipe suggestions, and manages their
+profile. An Admin maintains the supermarket-API integrations and the user database.
+
+<p align="center">
+  <img src="images/use-case-diagram.png" alt="UML use case diagram" width="660">
+</p>
+
+**Class diagram.** A `User` has `Ingredient`s (tracked as `Available Ingredient`s) and chooses
+`Recipe`s. A `Recipe` specifies its `Necessary Ingredient`s; when the User picks one it becomes a
+`Selected Recipe`. This lets the system work out whether a recipe can be cooked from what's in stock.
+
+<p align="center">
+  <img src="images/class-diagram.png" alt="UML class diagram" width="680">
+</p>
+
 ## User testing
 <p align="center">
   <img src="images/user-test-1.png" width="24%">
