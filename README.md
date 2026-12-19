@@ -32,9 +32,17 @@ Agile / Scrum across multiple sprints, grounded in real research:
 </p>
 
 ## Design & prototype
-Interactive prototype designed in Figma. *(Mockups below.)*
+Wireframes and an interactive prototype in Figma, covering the core flow: home -> add an item
+(manual / scan / import) -> confirm details -> inventory with expiry tracking.
 
-<!-- FIGMA: screenshot dei mockup da aggiungere qui -->
+<p align="center">
+  <img src="images/mockup-home.png" width="24%">
+  <img src="images/mockup-add-item.png" width="24%">
+  <img src="images/mockup-add-item-filled.png" width="24%">
+  <img src="images/mockup-inventory.png" width="24%">
+</p>
+
+🔗 [Figma - app wireframes](https://www.figma.com/design/PiCuL1c2PcsAm3WXfgL5aI/Mockup---Interface-Session---Design) · [Figma - personas board](https://www.figma.com/board/fqhnjfFVDhPeiC0HhAA64e/Persona)
 
 ## User testing
 <p align="center">
