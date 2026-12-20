@@ -62,28 +62,15 @@ profile. An Admin maintains the supermarket-API integrations and the user databa
   <img src="images/class-diagram.png" alt="UML class diagram" width="680">
 </p>
 
-## User testing
-<p align="center">
-  <img src="images/user-test-1.png" width="24%">
-  <img src="images/user-test-2.png" width="24%">
-  <img src="images/user-test-3.png" width="24%">
-  <img src="images/user-test-4.png" width="24%">
-</p>
-
 ## Documentation
+The exam deliverables:
 - [Product description](docs/product-description.pdf)
 - [Process overview](docs/process-overview.pdf)
-- [Technical overview](docs/technical-overview.pdf)
-- [User stories](docs/user-stories.pdf)
-- [Functional & non-functional requirements](docs/requirements.pdf)
-- [Interviews analysis](docs/interviews-analysis.pdf) · [Survey review](docs/survey-review.pdf)
-- [Literature review](docs/literature-review.pdf)
-- [User test report](docs/user-test-report.pdf)
+- [Technical overview](docs/technical-overview.pdf) - requirements, OO analysis & design, test specifications
 
 ## Team
-Group 6 - Scrummy Bears: Cristina Gallud Espelleta (PO), Dina Cravcenco (PO),
-Bianca-Maria Pavel (SM), Leonie Berthold (Dev), **Gabriele Matteoli (Dev)**,
-Simon Sebastian Neess Eldahl (Dev), Vanilla Lykke Rasmussen (Dev).
+Cristina Gallud Espelleta, Dina Cravcenco, Bianca-Maria Pavel, Leonie Berthold,
+**Gabriele Matteoli**, Simon Sebastian Neess Eldahl, Vanilla Lykke Rasmussen.
 
 ## Methods & tools
 Scrum · user research (interviews, survey, personas) · requirements engineering · Figma · usability testing
